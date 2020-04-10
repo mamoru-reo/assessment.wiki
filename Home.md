@@ -4,3 +4,6 @@
 
 ### 制約事項
 Chromeでしか使えません
+
+### 診断結果
+[kotira](results)
